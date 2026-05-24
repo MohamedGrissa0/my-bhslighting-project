@@ -1,0 +1,19 @@
+@import 'react-quill/dist/quill.snow.css';
+@import "tailwindcss";
+
+
+* {
+  box-sizing: border-box;
+
+}
+
+/* globals.css */
+.custom-date::-webkit-calendar-picker-indicator {
+  opacity: 0;
+  display: none;
+}
+.borderclass 
+{
+  border-color: #e3e8ef;
+  border-width: 0.5px;
+}

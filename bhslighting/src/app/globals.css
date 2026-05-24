@@ -1,0 +1,88 @@
+@import "tailwindcss";
+import 'swiper/css'
+import 'swiper/css/navigation'
+ body {
+      font-family: 'Montserrat', sans-serif;
+      padding-top: 80px; /* Compensation pour la navbar fixe */
+    }
+    .logo-text {
+      color: #2e6138;
+    }
+    .logo-accent {
+      color: #ea6232;
+    }
+    .bg-primary {
+      background-color: #2e6138;
+    }
+    .bg-cream {
+      background-color: #f8f5f0;
+    }
+    .text-primary {
+      color: #2e6138;
+    }
+    .text-accent {
+      color: #ea6232;
+    }
+    .bg-accent {
+      background-color: #ea6232;
+    }
+    .border-accent {
+      border-color: #ea6232;
+    }
+    .hover-bg-accent:hover {
+      background-color: #ea6232;
+    }
+    .cart-count {
+      position: absolute;
+      top: -8px;
+      right: -8px;
+      background: #ea6232;
+      color: white;
+      border-radius: 50%;
+      width: 20px;
+      height: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+    }
+    .product-card:hover .product-actions {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .product-actions {
+      opacity: 0;
+      transform: translateY(10px);
+      transition: all 0.3s ease;
+    }
+    .hero-gradient {
+      background: linear-gradient(
+        135deg,
+        rgba(46, 97, 56, 0.9) 0%,
+        rgba(234, 98, 50, 0.8) 100%
+      );
+    }
+    .nav-shadow {
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    }
+    .swiper-button-next, .swiper-button-prev {
+      color: #2e6138;
+      background: rgba(255,255,255,0.8);
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .swiper-button-next:after, .swiper-button-prev:after {
+      font-size: 20px;
+      font-weight: bold;
+    }
+    .testimonial-card {
+      transition: all 0.3s ease;
+    }
+    .testimonial-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
